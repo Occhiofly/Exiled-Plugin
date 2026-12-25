@@ -1,0 +1,18 @@
+# File creati durante la compilazione
+bin/
+obj/
+packages/
+
+# File personali dell'editor
+.vs/
+.idea/
+*.user
+*.suo
+
+# Librerie del gioco e di EXILED: non vanno ripubblicate
+*.dll
+*.pdb
+
+# File di sistema
+Thumbs.db
+.DS_Store

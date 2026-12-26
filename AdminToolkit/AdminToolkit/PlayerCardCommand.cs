@@ -3,6 +3,7 @@ using Exiled.API.Features;
 using RemoteAdmin;
 using System;
 using System.Linq;
+using Exiled.Permissions.Extensions;
 
 namespace AdminToolkit
 {
@@ -17,6 +18,12 @@ namespace AdminToolkit
 
         public bool Execute(ArraySegment<string> arguments, ICommandSender sender, out string response)
         {
+
+            if (!sender.CheckPermission("admintoolkit.playercard"))
+            {
+                response = "You do not have permission to use this command.";
+                return false;
+            }
 
             if (arguments.Count == 0)
             {

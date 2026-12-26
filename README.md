@@ -5,13 +5,13 @@ They are built with [EXILED](https://github.com/ExMod-Team/EXILED).
 
 ## Available plugins
 
-None yet: they are coming soon.
+- **[Welcome](Welcome/)**: shows a red welcome message with the player's name, then a blue invite to your Discord server. The invite link is a placeholder: change it in `Plugin.cs` before building.
 
 ## Installation
 
-1. Install EXILED on your server.
-2. Download the `.dll` file of the plugin you want.
-3. Copy it into the EXILED `Plugins` folder.
+1. Install EXILED (9.15.3 or newer) on your server.
+2. Open the plugin solution in Visual Studio, restore the NuGet packages and build it in `Release` mode.
+3. Copy the plugin `.dll` from `bin/Release` into the EXILED `Plugins` folder.
 4. Restart the server.
 
 ## License

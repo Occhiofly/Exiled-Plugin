@@ -44,8 +44,12 @@ namespace AdminToolkit
                 minutesPlayed = (int)(DateTime.Now - joined).TotalMinutes;
             }
 
+            // If the player is not in the dictionary, kills stays 0
+            Tracker.Kills.TryGetValue(player.UserId, out int kills);
+
             response = $"Player Card for {player.Nickname}:\n" +
                        $"Time played: {minutesPlayed} min\n" +
+                       $"Kills this round: {kills}\n" +
                        $"User ID: {player.UserId}\n" +
                        $"Role: {player.Role}\n" +
                        $"Health: {player.Health}\n" +

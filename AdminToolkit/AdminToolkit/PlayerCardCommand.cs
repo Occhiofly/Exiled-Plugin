@@ -38,7 +38,14 @@ namespace AdminToolkit
                 response = $"Player '{arguments.At(0)}' not found.";
                 return false;
             }
+            int minutesPlayed = 0;
+            if (Tracker.PlayerJoinTimes.TryGetValue(player.UserId, out DateTime joined))
+            {
+                minutesPlayed = (int)(DateTime.Now - joined).TotalMinutes;
+            }
+
             response = $"Player Card for {player.Nickname}:\n" +
+                       $"Time played: {minutesPlayed} min\n" +
                        $"User ID: {player.UserId}\n" +
                        $"Role: {player.Role}\n" +
                        $"Health: {player.Health}\n" +

@@ -7,6 +7,7 @@ They are built with [EXILED](https://github.com/ExMod-Team/EXILED).
 
 - **[Welcome](Welcome/)**: shows a red welcome message with the player's name, then a blue invite to your Discord server. The invite link is a placeholder: change it in `Plugin.cs` before building.
 - **[AdminToolkit](AdminToolkit/)**: a tool for moderators. The Remote Admin command `playercard <player>` (alias `pc`) shows time on the server, kills in the current round, user ID, role, health, position and inventory. It requires the `admintoolkit.playercard` permission.
+- **[Goodbye](Goodbye/)**: when a player leaves, everyone else sees a red goodbye message with their name.
 
 ## Installation
 
